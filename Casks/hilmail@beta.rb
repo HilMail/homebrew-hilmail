@@ -1,6 +1,6 @@
 cask "hilmail@beta" do
-  version "0.157"
-  sha256 "1900fc2f1e034c9221cf5f307976f89f5c6249769134e41679d454f998de4732"
+  version "0.159"
+  sha256 "9ad51260456ef35e99cfa0ccfd17065c45652a4ef0ff0611390b5c92d8dd577c"
 
   url "https://github.com/HilMail/homebrew-hilmail/releases/download/v#{version}/HilMail-v#{version}-macOS-arm64-Preview.dmg"
   name "HilMail Beta"
